@@ -1,0 +1,61 @@
+.training-content {
+    margin-top: 30px;
+    max-width: 1330px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.training-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.training-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(5px);
+}
+
+.training-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.training-header h3 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+.training-date {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    font-weight: 600;
+}
+
+.training-topics {
+    list-style: none;
+    padding-left: 0;
+}
+
+.training-topics li {
+    padding: 8px 0;
+    padding-left: 20px;
+    position: relative;
+    color: var(--text-dim);
+}
+
+.training-topics li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}

@@ -1,0 +1,133 @@
+.cert-slide-container {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.carousel-window {
+    overflow: hidden;
+    width: 100%;
+    border-radius: 20px;
+    position: relative;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    width: 100%;
+}
+
+.cert-slide {
+    flex: 0 0 100%;
+    /* Each slide takes full width of the window */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+    min-height: 400px;
+}
+
+.cert-slide-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cert-slide:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.cert-image {
+    flex: 1.2;
+    /* Give image slight priority */
+    border-radius: 15px;
+    overflow: hidden;
+    height: 350px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.cert-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* Ensure full certificate is visible */
+    transition: transform 0.5s ease;
+}
+
+.cert-slide:hover .cert-image img {
+    transform: scale(1.03);
+}
+
+.cert-info {
+    flex: 0.8;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cert-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cert-info h3 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.cert-provider {
+    font-size: 1.2rem;
+    color: var(--text-dim);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.slide-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.indicator {
+    width: 40px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.indicator.active {
+    background: var(--primary-color);
+    width: 60px;
+}
+
+@media (max-width: 968px) {
+    .cert-slide-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .cert-image {
+        width: 100%;
+        height: 250px;
+        flex: none;
+    }
+
+    .cert-info {
+        flex: none;
+        align-items: center;
+    }
+}
